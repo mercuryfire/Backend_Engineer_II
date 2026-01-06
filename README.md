@@ -12,7 +12,7 @@
 
 ### 請盡可能完成您考題，本考題的內容最主要是在了解您對於
 
-（1）. SQL SERVER / Stored Procedure / JSON 與 CURD 的應用<BR>
+（1）. SQL SERVER 2019~2022 / Stored Procedure / JSON 與 CURD 的應用<BR>
 （2）. Visual Studio 操作<BR>
 （3）. .NET Core 8 Web API MVC 技術的應用<BR>
 （4）. GitHub 版控應用<BR>
